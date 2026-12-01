@@ -1,1004 +1,1016 @@
 {
   "universe": "extended",
   "starting_capital": 100000.0,
-  "account_balance": 96424.24925050694,
+  "account_balance": 95654.62788230034,
   "interval": "30m",
   "seed": 7,
   "inception": "2026-08-18T09:30:00",
-  "last_processed": "2026-11-27T12:30:00",
+  "last_processed": "2026-11-30T15:30:00",
   "positions": [
     {
-      "symbol": "ACN",
-      "quantity": -11.0,
-      "avg_price": 241.68636363636367,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
+      "symbol": "AAPL",
+      "quantity": 4.0,
+      "avg_price": 354.78,
+      "entry_ts": "2026-11-30T20:30:00+00:00"
+    },
+    {
+      "symbol": "ABBV",
+      "quantity": 5.0,
+      "avg_price": 290.198,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
       "symbol": "ADI",
-      "quantity": 2.0,
-      "avg_price": 314.1,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "quantity": -7.0,
+      "avg_price": 356.67,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
+    },
+    {
+      "symbol": "ADP",
+      "quantity": 4.0,
+      "avg_price": 314.65,
+      "entry_ts": "2026-11-30T19:30:00+00:00"
+    },
+    {
+      "symbol": "ADSK",
+      "quantity": 4.0,
+      "avg_price": 246.45,
+      "entry_ts": "2026-11-30T16:00:00+00:00"
     },
     {
       "symbol": "AEHR",
-      "quantity": 10.0,
-      "avg_price": 42.15,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
+      "quantity": -26.0,
+      "avg_price": 46.2,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
-      "symbol": "AFRM",
-      "quantity": -32.0,
-      "avg_price": 61.839687500000004,
-      "entry_ts": "2026-11-27T16:30:00+00:00"
+      "symbol": "AES",
+      "quantity": 1015.0,
+      "avg_price": 15.03,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
       "symbol": "AG",
-      "quantity": -146.0,
-      "avg_price": 12.098904109589041,
-      "entry_ts": "2026-11-27T16:30:00+00:00"
+      "quantity": -293.0,
+      "avg_price": 12.194232081911263,
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
       "symbol": "ALAB",
-      "quantity": 1.0,
-      "avg_price": 198.93,
-      "entry_ts": "2026-11-27T18:00:00+00:00"
+      "quantity": -9.0,
+      "avg_price": 218.88666666666666,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
-      "symbol": "ALNY",
-      "quantity": -11.0,
-      "avg_price": 157.53,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "symbol": "ALGN",
+      "quantity": 9.0,
+      "avg_price": 163.13,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
-      "symbol": "AMAT",
-      "quantity": 2.0,
-      "avg_price": 311.2,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
-    },
-    {
-      "symbol": "AMD",
-      "quantity": 2.0,
-      "avg_price": 423.31,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
-    },
-    {
-      "symbol": "AMZN",
+      "symbol": "ALL",
       "quantity": 5.0,
-      "avg_price": 251.92,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "avg_price": 267.69,
+      "entry_ts": "2026-11-30T16:00:00+00:00"
     },
     {
-      "symbol": "ANET",
-      "quantity": 4.0,
-      "avg_price": 169.232,
-      "entry_ts": "2026-11-27T15:30:00+00:00"
-    },
-    {
-      "symbol": "AR",
-      "quantity": -89.0,
-      "avg_price": 37.65,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
+      "symbol": "AMKR",
+      "quantity": -78.0,
+      "avg_price": 35.92,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
       "symbol": "ARWR",
-      "quantity": -74.0,
-      "avg_price": 46.43,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "quantity": -57.0,
+      "avg_price": 50.4,
+      "entry_ts": "2026-11-30T20:30:00+00:00"
     },
     {
       "symbol": "ASTS",
-      "quantity": -35.0,
-      "avg_price": 26.32,
-      "entry_ts": "2026-11-27T17:30:00+00:00"
+      "quantity": -98.0,
+      "avg_price": 28.402857142857144,
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
       "symbol": "AVAV",
-      "quantity": -20.0,
-      "avg_price": 95.99,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
+      "quantity": -45.0,
+      "avg_price": 97.44377777777778,
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
       "symbol": "AXON",
-      "quantity": -14.0,
+      "quantity": -10.0,
       "avg_price": 333.8,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
-      "symbol": "AXSM",
-      "quantity": -15.0,
-      "avg_price": 144.53,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "symbol": "BAX",
+      "quantity": 60.0,
+      "avg_price": 26.44,
+      "entry_ts": "2026-11-30T16:00:00+00:00"
     },
     {
       "symbol": "BDX",
-      "quantity": 20.0,
-      "avg_price": 221.045,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "quantity": 15.0,
+      "avg_price": 221.05,
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
-      "symbol": "BLDR",
-      "quantity": -51.0,
-      "avg_price": 60.97941176470588,
-      "entry_ts": "2026-11-27T15:30:00+00:00"
+      "symbol": "BE",
+      "quantity": -11.0,
+      "avg_price": 177.31,
+      "entry_ts": "2026-11-30T18:30:00+00:00"
+    },
+    {
+      "symbol": "BIIB",
+      "quantity": 4.0,
+      "avg_price": 260.4,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
       "symbol": "BRK-B",
       "quantity": 9.0,
-      "avg_price": 577.8966666666666,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "avg_price": 577.9,
+      "entry_ts": "2026-10-29T15:00:00+00:00"
+    },
+    {
+      "symbol": "BURL",
+      "quantity": 2.0,
+      "avg_price": 242.53,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
+    },
+    {
+      "symbol": "CAG",
+      "quantity": 60.0,
+      "avg_price": 14.89,
+      "entry_ts": "2026-11-30T21:00:00+00:00"
     },
     {
       "symbol": "CAH",
-      "quantity": 15.0,
+      "quantity": 10.0,
       "avg_price": 273.79,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
-    },
-    {
-      "symbol": "CAVA",
-      "quantity": -67.0,
-      "avg_price": 55.156417910447765,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
       "symbol": "CBOE",
-      "quantity": 8.0,
-      "avg_price": 354.88750000000005,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "quantity": 4.0,
+      "avg_price": 354.89,
+      "entry_ts": "2026-10-29T15:00:00+00:00"
+    },
+    {
+      "symbol": "CCJ",
+      "quantity": -58.0,
+      "avg_price": 64.57137931034484,
+      "entry_ts": "2026-11-30T15:00:00+00:00"
     },
     {
       "symbol": "CDE",
-      "quantity": -139.0,
-      "avg_price": 11.52,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
-    },
-    {
-      "symbol": "CEG",
-      "quantity": 5.0,
-      "avg_price": 233.05,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
-    },
-    {
-      "symbol": "CG",
-      "quantity": -59.0,
-      "avg_price": 40.63,
-      "entry_ts": "2026-11-27T18:00:00+00:00"
+      "quantity": -271.0,
+      "avg_price": 12.062066420664207,
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
       "symbol": "CHD",
       "quantity": 17.0,
-      "avg_price": 113.51,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
-    },
-    {
-      "symbol": "CHTR",
-      "quantity": -12.0,
-      "avg_price": 155.83,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
+      "avg_price": 113.27958333333333,
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
       "symbol": "CIFR",
-      "quantity": 95.0,
-      "avg_price": 5.54,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
+      "quantity": -446.0,
+      "avg_price": 6.214798206278028,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
+    },
+    {
+      "symbol": "CINF",
+      "quantity": 10.0,
+      "avg_price": 190.24,
+      "entry_ts": "2026-11-30T20:30:00+00:00"
     },
     {
       "symbol": "CL",
       "quantity": 19.0,
       "avg_price": 99.68,
-      "entry_ts": "2026-11-27T17:00:00+00:00"
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
       "symbol": "CLF",
-      "quantity": -151.0,
-      "avg_price": 11.65,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
+      "quantity": -424.0,
+      "avg_price": 11.828160377358492,
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
       "symbol": "CLS",
-      "quantity": 2.0,
-      "avg_price": 201.64,
-      "entry_ts": "2026-11-27T17:30:00+00:00"
+      "quantity": -8.0,
+      "avg_price": 219.1,
+      "entry_ts": "2026-11-30T19:30:00+00:00"
     },
     {
       "symbol": "CLSK",
-      "quantity": 96.0,
-      "avg_price": 5.0,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
+      "quantity": -284.0,
+      "avg_price": 5.16,
+      "entry_ts": "2026-11-30T20:30:00+00:00"
+    },
+    {
+      "symbol": "CLX",
+      "quantity": 10.0,
+      "avg_price": 111.36,
+      "entry_ts": "2026-11-30T19:30:00+00:00"
+    },
+    {
+      "symbol": "CMCSA",
+      "quantity": 54.0,
+      "avg_price": 25.43,
+      "entry_ts": "2026-11-30T16:00:00+00:00"
     },
     {
       "symbol": "CMG",
       "quantity": 54.0,
       "avg_price": 36.1,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "entry_ts": "2026-10-29T15:00:00+00:00"
+    },
+    {
+      "symbol": "COHR",
+      "quantity": -9.0,
+      "avg_price": 237.36555555555555,
+      "entry_ts": "2026-11-30T16:00:00+00:00"
     },
     {
       "symbol": "CORZ",
-      "quantity": 64.0,
-      "avg_price": 10.94,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
+      "quantity": -134.0,
+      "avg_price": 12.07,
+      "entry_ts": "2026-11-30T19:30:00+00:00"
     },
     {
       "symbol": "COST",
-      "quantity": 6.0,
+      "quantity": 4.0,
       "avg_price": 1095.45,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
-      "symbol": "CRM",
-      "quantity": -12.0,
-      "avg_price": 194.71,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "symbol": "CPRT",
+      "quantity": 41.0,
+      "avg_price": 32.63,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
-      "symbol": "CRS",
-      "quantity": 3.0,
-      "avg_price": 261.38,
-      "entry_ts": "2026-11-27T17:00:00+00:00"
-    },
-    {
-      "symbol": "CSGP",
-      "quantity": -85.0,
-      "avg_price": 31.66,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
-    },
-    {
-      "symbol": "CTSH",
-      "quantity": -56.0,
-      "avg_price": 63.74,
-      "entry_ts": "2026-11-27T15:30:00+00:00"
-    },
-    {
-      "symbol": "CTVA",
-      "quantity": -329.0,
-      "avg_price": 8.228054711246202,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
-    },
-    {
-      "symbol": "CYTK",
-      "quantity": -54.0,
-      "avg_price": 55.12,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "symbol": "CRDO",
+      "quantity": -13.0,
+      "avg_price": 120.99,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
       "symbol": "DGX",
       "quantity": 11.0,
       "avg_price": 266.84,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
-      "symbol": "DKNG",
-      "quantity": -205.0,
-      "avg_price": 17.21,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "symbol": "DIS",
+      "quantity": 9.0,
+      "avg_price": 127.85,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
-      "symbol": "DKS",
-      "quantity": -21.0,
-      "avg_price": 155.79,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
-    },
-    {
-      "symbol": "DOW",
-      "quantity": -106.0,
-      "avg_price": 30.15,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
+      "symbol": "DLTR",
+      "quantity": 6.0,
+      "avg_price": 146.28,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
       "symbol": "DPZ",
       "quantity": 5.0,
       "avg_price": 356.48,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
-      "symbol": "DVA",
-      "quantity": -14.0,
-      "avg_price": 164.56,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
+      "symbol": "DUK",
+      "quantity": 20.0,
+      "avg_price": 132.03,
+      "entry_ts": "2026-11-30T15:00:00+00:00"
     },
     {
-      "symbol": "DVN",
-      "quantity": -65.0,
-      "avg_price": 43.19,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
+      "symbol": "EG",
+      "quantity": 4.0,
+      "avg_price": 431.95,
+      "entry_ts": "2026-11-30T16:00:00+00:00"
     },
     {
-      "symbol": "ENPH",
-      "quantity": -70.0,
-      "avg_price": 21.8,
-      "entry_ts": "2026-11-27T17:30:00+00:00"
+      "symbol": "EIX",
+      "quantity": 26.0,
+      "avg_price": 62.54,
+      "entry_ts": "2026-11-30T16:30:00+00:00"
     },
     {
       "symbol": "ENTG",
-      "quantity": 3.0,
-      "avg_price": 129.9,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
+      "quantity": -20.0,
+      "avg_price": 146.59,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
-      "symbol": "EQIX",
-      "quantity": 1.0,
-      "avg_price": 971.73,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
+      "symbol": "EPAM",
+      "quantity": 6.0,
+      "avg_price": 165.81,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
-      "symbol": "EQX",
-      "quantity": -165.0,
-      "avg_price": 9.07,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "symbol": "ES",
+      "quantity": 31.0,
+      "avg_price": 73.05,
+      "entry_ts": "2026-11-30T15:00:00+00:00"
     },
     {
       "symbol": "EW",
       "quantity": 30.0,
       "avg_price": 104.91,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
       "symbol": "EXR",
       "quantity": 17.0,
       "avg_price": 161.79,
-      "entry_ts": "2026-11-27T18:00:00+00:00"
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
       "symbol": "FCEL",
-      "quantity": -114.0,
-      "avg_price": 8.02,
-      "entry_ts": "2026-11-27T17:30:00+00:00"
+      "quantity": -448.0,
+      "avg_price": 8.197410714285715,
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
-      "symbol": "FIS",
-      "quantity": -184.0,
-      "avg_price": 27.057554347826088,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "symbol": "FICO",
+      "quantity": 1.0,
+      "avg_price": 697.64,
+      "entry_ts": "2026-11-30T16:00:00+00:00"
     },
     {
       "symbol": "FLEX",
-      "quantity": 7.0,
-      "avg_price": 68.99,
-      "entry_ts": "2026-11-27T16:30:00+00:00"
-    },
-    {
-      "symbol": "FMC",
-      "quantity": -404.0,
-      "avg_price": 4.1790594059405946,
-      "entry_ts": "2026-11-27T16:30:00+00:00"
+      "quantity": -36.0,
+      "avg_price": 74.90666666666668,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
       "symbol": "FORM",
-      "quantity": 8.0,
-      "avg_price": 72.85,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
+      "quantity": -29.0,
+      "avg_price": 80.73,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
-      "symbol": "GFI",
-      "quantity": -40.0,
-      "avg_price": 36.03,
-      "entry_ts": "2026-11-27T18:00:00+00:00"
+      "symbol": "GEHC",
+      "quantity": 19.0,
+      "avg_price": 83.54,
+      "entry_ts": "2026-11-30T17:30:00+00:00"
     },
     {
-      "symbol": "GLXY",
-      "quantity": 32.0,
-      "avg_price": 11.76,
-      "entry_ts": "2026-11-27T18:00:00+00:00"
+      "symbol": "GEN",
+      "quantity": 49.0,
+      "avg_price": 30.39469387755102,
+      "entry_ts": "2026-11-30T18:00:00+00:00"
     },
     {
-      "symbol": "GOOG",
+      "symbol": "GILD",
+      "quantity": 7.0,
+      "avg_price": 175.49,
+      "entry_ts": "2026-11-30T19:30:00+00:00"
+    },
+    {
+      "symbol": "GIS",
+      "quantity": 23.0,
+      "avg_price": 34.4,
+      "entry_ts": "2026-11-30T20:00:00+00:00"
+    },
+    {
+      "symbol": "HD",
       "quantity": 4.0,
-      "avg_price": 268.96,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
+      "avg_price": 360.0075,
+      "entry_ts": "2026-11-30T19:30:00+00:00"
     },
     {
-      "symbol": "GOOGL",
-      "quantity": 4.0,
-      "avg_price": 270.84,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
-    },
-    {
-      "symbol": "HAL",
-      "quantity": -95.0,
-      "avg_price": 32.44,
-      "entry_ts": "2026-11-27T18:00:00+00:00"
-    },
-    {
-      "symbol": "HALO",
-      "quantity": -37.0,
-      "avg_price": 94.32,
-      "entry_ts": "2026-11-27T15:30:00+00:00"
-    },
-    {
-      "symbol": "HAS",
-      "quantity": 16.0,
-      "avg_price": 108.78,
-      "entry_ts": "2026-11-27T17:00:00+00:00"
+      "symbol": "HIMS",
+      "quantity": -181.0,
+      "avg_price": 15.26,
+      "entry_ts": "2026-11-30T19:30:00+00:00"
     },
     {
       "symbol": "HL",
-      "quantity": -142.0,
-      "avg_price": 11.2,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "quantity": -216.0,
+      "avg_price": 11.508333333333333,
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
       "symbol": "HPE",
-      "quantity": 11.0,
-      "avg_price": 42.28,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
-    },
-    {
-      "symbol": "HPQ",
-      "quantity": -93.0,
-      "avg_price": 31.381505376344087,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "quantity": -42.0,
+      "avg_price": 44.83,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
       "symbol": "HRL",
-      "quantity": 78.0,
-      "avg_price": 23.07,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "quantity": 69.0,
+      "avg_price": 22.9,
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
-      "symbol": "HUBS",
-      "quantity": -12.0,
-      "avg_price": 210.29,
-      "entry_ts": "2026-11-27T15:00:00+00:00"
+      "symbol": "HSY",
+      "quantity": 5.0,
+      "avg_price": 176.86,
+      "entry_ts": "2026-11-30T20:30:00+00:00"
     },
     {
-      "symbol": "HWM",
-      "quantity": 6.0,
-      "avg_price": 212.31,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "symbol": "HUT",
+      "quantity": -52.0,
+      "avg_price": 55.87019230769231,
+      "entry_ts": "2026-11-30T16:00:00+00:00"
     },
     {
       "symbol": "IDXX",
-      "quantity": 4.0,
-      "avg_price": 703.4125,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "quantity": 3.0,
+      "avg_price": 703.41,
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
       "symbol": "INSM",
-      "quantity": -12.0,
-      "avg_price": 146.94,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "quantity": 2.0,
+      "avg_price": 170.6,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
       "symbol": "IONQ",
-      "quantity": -49.0,
-      "avg_price": 25.085714285714285,
-      "entry_ts": "2026-11-27T16:30:00+00:00"
-    },
-    {
-      "symbol": "IONS",
-      "quantity": -104.0,
-      "avg_price": 29.51,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "quantity": -92.0,
+      "avg_price": 25.538695652173917,
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
       "symbol": "IP",
       "quantity": -190.0,
-      "avg_price": 34.11905263157895,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
+      "avg_price": 34.12,
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
       "symbol": "IREN",
-      "quantity": 34.0,
-      "avg_price": 13.07,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
-    },
-    {
-      "symbol": "IT",
-      "quantity": -19.0,
-      "avg_price": 186.46,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
-    },
-    {
-      "symbol": "J",
-      "quantity": 10.0,
-      "avg_price": 143.48,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "quantity": -143.0,
+      "avg_price": 14.77,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
       "symbol": "JOBY",
-      "quantity": -346.0,
-      "avg_price": 4.03,
-      "entry_ts": "2026-11-27T17:30:00+00:00"
+      "quantity": -890.0,
+      "avg_price": 4.059278232717577,
+      "entry_ts": "2026-11-30T18:30:00+00:00"
     },
     {
-      "symbol": "KGC",
-      "quantity": -82.0,
-      "avg_price": 19.47,
-      "entry_ts": "2026-11-27T17:30:00+00:00"
+      "symbol": "KDP",
+      "quantity": 43.0,
+      "avg_price": 34.31,
+      "entry_ts": "2026-11-30T16:00:00+00:00"
     },
     {
       "symbol": "KIM",
-      "quantity": 131.0,
-      "avg_price": 26.08,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "quantity": 73.0,
+      "avg_price": 25.52,
+      "entry_ts": "2026-11-30T20:00:00+00:00"
+    },
+    {
+      "symbol": "KLAC",
+      "quantity": -14.0,
+      "avg_price": 147.06,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
+    },
+    {
+      "symbol": "KLIC",
+      "quantity": -34.0,
+      "avg_price": 62.54,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
       "symbol": "KO",
       "quantity": 22.0,
       "avg_price": 98.17,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "entry_ts": "2026-10-29T15:00:00+00:00"
+    },
+    {
+      "symbol": "KR",
+      "quantity": 17.0,
+      "avg_price": 67.39,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
       "symbol": "KTOS",
-      "quantity": -102.0,
-      "avg_price": 28.68,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
-    },
-    {
-      "symbol": "LDOS",
-      "quantity": -25.0,
-      "avg_price": 131.46,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
+      "quantity": -143.0,
+      "avg_price": 29.256293706293704,
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
       "symbol": "LH",
-      "quantity": 6.0,
-      "avg_price": 368.84,
-      "entry_ts": "2026-11-27T15:00:00+00:00"
+      "quantity": 5.0,
+      "avg_price": 368.61,
+      "entry_ts": "2026-11-30T20:00:00+00:00"
+    },
+    {
+      "symbol": "LITE",
+      "quantity": -4.0,
+      "avg_price": 550.65,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
       "symbol": "LOW",
-      "quantity": 8.0,
-      "avg_price": 234.97,
-      "entry_ts": "2026-11-27T16:30:00+00:00"
-    },
-    {
-      "symbol": "LRCX",
-      "quantity": 4.0,
-      "avg_price": 186.76,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
+      "quantity": 6.0,
+      "avg_price": 237.9266666666667,
+      "entry_ts": "2026-11-30T19:30:00+00:00"
     },
     {
       "symbol": "LSCC",
-      "quantity": 7.0,
-      "avg_price": 100.95,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
+      "quantity": -19.0,
+      "avg_price": 114.13947368421053,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
-      "symbol": "LYB",
-      "quantity": -52.0,
-      "avg_price": 57.56,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
+      "symbol": "LUNR",
+      "quantity": -261.0,
+      "avg_price": 10.94,
+      "entry_ts": "2026-11-30T16:00:00+00:00"
     },
     {
-      "symbol": "LYFT",
-      "quantity": -100.0,
-      "avg_price": 17.94,
-      "entry_ts": "2026-11-27T17:00:00+00:00"
+      "symbol": "LVS",
+      "quantity": 28.0,
+      "avg_price": 39.15,
+      "entry_ts": "2026-11-30T17:00:00+00:00"
     },
     {
-      "symbol": "MAR",
-      "quantity": 4.0,
-      "avg_price": 417.39,
-      "entry_ts": "2026-11-27T17:00:00+00:00"
+      "symbol": "MARA",
+      "quantity": -462.0,
+      "avg_price": 5.764329004329004,
+      "entry_ts": "2026-11-30T16:00:00+00:00"
     },
     {
       "symbol": "MCD",
-      "quantity": 11.0,
-      "avg_price": 284.8681818181818,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "quantity": 8.0,
+      "avg_price": 284.87,
+      "entry_ts": "2026-10-29T15:00:00+00:00"
+    },
+    {
+      "symbol": "MCHP",
+      "quantity": -45.0,
+      "avg_price": 61.97,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
       "symbol": "MCK",
-      "quantity": 3.0,
+      "quantity": 2.0,
       "avg_price": 1080.2,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
-    },
-    {
-      "symbol": "MDGL",
-      "quantity": -8.0,
-      "avg_price": 425.18,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
       "symbol": "MDLZ",
-      "quantity": 31.0,
-      "avg_price": 67.39,
-      "entry_ts": "2026-11-27T17:00:00+00:00"
+      "quantity": 24.0,
+      "avg_price": 67.04,
+      "entry_ts": "2026-11-30T19:30:00+00:00"
     },
     {
       "symbol": "MDT",
-      "quantity": 32.0,
+      "quantity": 15.0,
       "avg_price": 97.17,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
-    },
-    {
-      "symbol": "MELI",
-      "quantity": -2.0,
-      "avg_price": 1527.12,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
       "symbol": "MGM",
       "quantity": 50.0,
       "avg_price": 35.12,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
-      "symbol": "MKTX",
-      "quantity": 151.0,
-      "avg_price": 165.53,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "symbol": "MKC",
+      "quantity": 16.0,
+      "avg_price": 47.56,
+      "entry_ts": "2026-11-30T20:30:00+00:00"
     },
     {
-      "symbol": "MSFT",
-      "quantity": 2.0,
-      "avg_price": 490.36,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
+      "symbol": "MMM",
+      "quantity": 7.0,
+      "avg_price": 189.32,
+      "entry_ts": "2026-11-30T21:00:00+00:00"
+    },
+    {
+      "symbol": "MRVL",
+      "quantity": -15.0,
+      "avg_price": 146.0926666666667,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
       "symbol": "MSI",
-      "quantity": 5.0,
-      "avg_price": 532.1600000000001,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "quantity": 4.0,
+      "avg_price": 532.16,
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
       "symbol": "MU",
-      "quantity": 1.0,
-      "avg_price": 625.21,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
+      "quantity": -2.0,
+      "avg_price": 697.61,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
-      "symbol": "NEE",
-      "quantity": 30.0,
-      "avg_price": 85.09,
-      "entry_ts": "2026-11-27T17:30:00+00:00"
+      "symbol": "NVMI",
+      "quantity": -6.0,
+      "avg_price": 321.51,
+      "entry_ts": "2026-11-30T20:30:00+00:00"
     },
     {
-      "symbol": "NKE",
-      "quantity": -81.0,
-      "avg_price": 35.98,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "symbol": "NVTS",
+      "quantity": -326.0,
+      "avg_price": 7.603680981595093,
+      "entry_ts": "2026-11-30T18:00:00+00:00"
     },
     {
-      "symbol": "NU",
-      "quantity": -182.0,
-      "avg_price": 13.182692307692308,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
+      "symbol": "O",
+      "quantity": 40.0,
+      "avg_price": 59.94,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
-      "symbol": "NVDA",
-      "quantity": 4.0,
-      "avg_price": 146.97,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
+      "symbol": "OKLO",
+      "quantity": -148.0,
+      "avg_price": 21.987364864864865,
+      "entry_ts": "2026-11-30T18:30:00+00:00"
+    },
+    {
+      "symbol": "OMC",
+      "quantity": 13.0,
+      "avg_price": 90.18,
+      "entry_ts": "2026-11-30T20:00:00+00:00"
+    },
+    {
+      "symbol": "ON",
+      "quantity": -42.0,
+      "avg_price": 69.26,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
       "symbol": "ONTO",
-      "quantity": 3.0,
-      "avg_price": 172.65,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
-    },
-    {
-      "symbol": "ORCL",
-      "quantity": 7.0,
-      "avg_price": 105.09,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
+      "quantity": -10.0,
+      "avg_price": 189.44,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
       "symbol": "ORLY",
       "quantity": 21.0,
       "avg_price": 95.99,
-      "entry_ts": "2026-11-27T18:00:00+00:00"
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
       "symbol": "PAAS",
-      "quantity": -53.0,
-      "avg_price": 32.57,
-      "entry_ts": "2026-11-27T15:00:00+00:00"
+      "quantity": -87.0,
+      "avg_price": 33.46103448275862,
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
-      "symbol": "PATH",
-      "quantity": -184.0,
-      "avg_price": 12.16,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "symbol": "PANW",
+      "quantity": -8.0,
+      "avg_price": 399.58500000000004,
+      "entry_ts": "2026-11-30T16:00:00+00:00"
+    },
+    {
+      "symbol": "PCG",
+      "quantity": 108.0,
+      "avg_price": 14.31,
+      "entry_ts": "2026-11-30T18:30:00+00:00"
+    },
+    {
+      "symbol": "PEP",
+      "quantity": 10.0,
+      "avg_price": 141.87,
+      "entry_ts": "2026-11-30T16:00:00+00:00"
     },
     {
       "symbol": "PG",
       "quantity": 18.0,
       "avg_price": 173.39,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
-      "symbol": "PINS",
-      "quantity": -187.0,
-      "avg_price": 18.92,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
-    },
-    {
-      "symbol": "PLTR",
-      "quantity": -11.0,
-      "avg_price": 164.32454545454544,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
-    },
-    {
-      "symbol": "PSA",
-      "quantity": 8.0,
-      "avg_price": 338.42,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
+      "symbol": "PL",
+      "quantity": -222.0,
+      "avg_price": 11.796216216216216,
+      "entry_ts": "2026-11-30T17:30:00+00:00"
     },
     {
       "symbol": "PTC",
       "quantity": 64.0,
       "avg_price": 196.69,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
-    },
-    {
-      "symbol": "PWR",
-      "quantity": 1.0,
-      "avg_price": 580.32,
-      "entry_ts": "2026-11-27T17:00:00+00:00"
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
       "symbol": "QBTS",
-      "quantity": -117.0,
-      "avg_price": 7.59,
-      "entry_ts": "2026-11-27T17:00:00+00:00"
+      "quantity": -471.0,
+      "avg_price": 7.939554140127388,
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
-      "symbol": "QCOM",
-      "quantity": -10.0,
-      "avg_price": 178.15,
-      "entry_ts": "2026-11-27T17:00:00+00:00"
+      "symbol": "QS",
+      "quantity": -862.0,
+      "avg_price": 3.166800894854586,
+      "entry_ts": "2026-11-30T18:00:00+00:00"
     },
     {
-      "symbol": "RBLX",
-      "quantity": -51.0,
-      "avg_price": 53.727254901960784,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "symbol": "RDW",
+      "quantity": -458.0,
+      "avg_price": 6.770131004366813,
+      "entry_ts": "2026-11-30T16:00:00+00:00"
     },
     {
-      "symbol": "RDDT",
-      "quantity": -20.0,
-      "avg_price": 89.99914285714286,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "symbol": "REGN",
+      "quantity": 1.0,
+      "avg_price": 978.89,
+      "entry_ts": "2026-11-30T16:00:00+00:00"
     },
     {
       "symbol": "RGTI",
-      "quantity": -113.0,
-      "avg_price": 8.49,
-      "entry_ts": "2026-11-27T17:00:00+00:00"
+      "quantity": -424.0,
+      "avg_price": 8.826485849056604,
+      "entry_ts": "2026-11-30T15:30:00+00:00"
     },
     {
-      "symbol": "RIG",
-      "quantity": -716.0,
-      "avg_price": 4.932435643564356,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "symbol": "RIOT",
+      "quantity": -110.0,
+      "avg_price": 18.48,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
-      "symbol": "RIVN",
-      "quantity": -146.0,
-      "avg_price": 12.01,
-      "entry_ts": "2026-11-27T17:30:00+00:00"
+      "symbol": "RKLB",
+      "quantity": -70.0,
+      "avg_price": 54.20771428571428,
+      "entry_ts": "2026-11-30T16:00:00+00:00"
+    },
+    {
+      "symbol": "RMBS",
+      "quantity": -34.0,
+      "avg_price": 76.61,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
+    },
+    {
+      "symbol": "RMD",
+      "quantity": 5.0,
+      "avg_price": 238.86,
+      "entry_ts": "2026-11-30T20:00:00+00:00"
     },
     {
       "symbol": "ROL",
-      "quantity": 68.0,
+      "quantity": 51.0,
       "avg_price": 38.25,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
-    },
-    {
-      "symbol": "RRC",
-      "quantity": -67.0,
-      "avg_price": 51.16,
-      "entry_ts": "2026-11-27T18:00:00+00:00"
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
       "symbol": "RSG",
       "quantity": 10.0,
       "avg_price": 254.3,
-      "entry_ts": "2026-11-27T17:30:00+00:00"
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
-      "symbol": "SHOP",
-      "quantity": -10.0,
-      "avg_price": 141.85,
-      "entry_ts": "2026-11-27T17:00:00+00:00"
+      "symbol": "SANM",
+      "quantity": -11.0,
+      "avg_price": 152.38,
+      "entry_ts": "2026-11-30T20:30:00+00:00"
     },
     {
-      "symbol": "SJM",
-      "quantity": 11.0,
-      "avg_price": 127.18,
-      "entry_ts": "2026-11-27T17:00:00+00:00"
+      "symbol": "SCHW",
+      "quantity": 18.0,
+      "avg_price": 94.29,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
-      "symbol": "SLB",
-      "quantity": -58.0,
-      "avg_price": 49.76,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
+      "symbol": "SHW",
+      "quantity": 4.0,
+      "avg_price": 359.83,
+      "entry_ts": "2026-11-30T21:00:00+00:00"
+    },
+    {
+      "symbol": "SITM",
+      "quantity": -6.0,
+      "avg_price": 445.96,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
+    },
+    {
+      "symbol": "SMR",
+      "quantity": -815.0,
+      "avg_price": 3.6802576687116564,
+      "entry_ts": "2026-11-30T17:00:00+00:00"
     },
     {
       "symbol": "SPG",
-      "quantity": 12.0,
-      "avg_price": 231.65,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "quantity": 10.0,
+      "avg_price": 235.24,
+      "entry_ts": "2026-11-30T18:00:00+00:00"
     },
     {
       "symbol": "STE",
-      "quantity": 8.0,
-      "avg_price": 261.6425,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "quantity": 11.0,
+      "avg_price": 260.68545454545455,
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
-      "symbol": "SWKS",
-      "quantity": -40.0,
-      "avg_price": 86.1925,
-      "entry_ts": "2026-11-27T15:30:00+00:00"
+      "symbol": "STX",
+      "quantity": -4.0,
+      "avg_price": 555.5825,
+      "entry_ts": "2026-11-30T16:00:00+00:00"
     },
     {
-      "symbol": "TCOM",
-      "quantity": 44.0,
-      "avg_price": 40.69,
-      "entry_ts": "2026-11-27T17:30:00+00:00"
+      "symbol": "SYK",
+      "quantity": 5.0,
+      "avg_price": 327.0,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
-      "symbol": "TEAM",
-      "quantity": -14.0,
-      "avg_price": 143.06,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "symbol": "T",
+      "quantity": 58.0,
+      "avg_price": 23.24,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
       "symbol": "TECH",
-      "quantity": 276.0,
-      "avg_price": 72.84,
-      "entry_ts": "2026-11-27T17:00:00+00:00"
+      "quantity": 232.0,
+      "avg_price": 72.89,
+      "entry_ts": "2026-11-30T21:00:00+00:00"
     },
     {
-      "symbol": "TRMB",
-      "quantity": -88.0,
-      "avg_price": 54.25262411347518,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "symbol": "TECK",
+      "quantity": -54.0,
+      "avg_price": 54.5,
+      "entry_ts": "2026-11-30T21:00:00+00:00"
     },
     {
-      "symbol": "TSM",
-      "quantity": 1.0,
-      "avg_price": 348.35,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
+      "symbol": "TEM",
+      "quantity": -42.0,
+      "avg_price": 58.06,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
+    },
+    {
+      "symbol": "TER",
+      "quantity": -10.0,
+      "avg_price": 238.2,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
+    },
+    {
+      "symbol": "TGT",
+      "quantity": 6.0,
+      "avg_price": 172.21,
+      "entry_ts": "2026-11-30T16:00:00+00:00"
+    },
+    {
+      "symbol": "TMUS",
+      "quantity": 8.0,
+      "avg_price": 167.17,
+      "entry_ts": "2026-11-30T16:00:00+00:00"
+    },
+    {
+      "symbol": "TPR",
+      "quantity": 8.0,
+      "avg_price": 130.15,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
+    },
+    {
+      "symbol": "TSCO",
+      "quantity": 21.0,
+      "avg_price": 39.03,
+      "entry_ts": "2026-11-30T19:30:00+00:00"
+    },
+    {
+      "symbol": "TSEM",
+      "quantity": -13.0,
+      "avg_price": 135.34,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
       "symbol": "TW",
-      "quantity": 21.0,
-      "avg_price": 128.09,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "quantity": 15.0,
+      "avg_price": 128.41,
+      "entry_ts": "2026-11-30T15:30:00+00:00"
     },
     {
-      "symbol": "TXN",
-      "quantity": 2.0,
-      "avg_price": 275.0,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
+      "symbol": "TWST",
+      "quantity": -22.0,
+      "avg_price": 116.56090909090909,
+      "entry_ts": "2026-11-30T16:30:00+00:00"
     },
     {
       "symbol": "UCTT",
-      "quantity": 15.0,
-      "avg_price": 35.42,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
-    },
-    {
-      "symbol": "UPST",
-      "quantity": -103.0,
-      "avg_price": 17.184666666666665,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "quantity": -46.0,
+      "avg_price": 38.78,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     },
     {
       "symbol": "UUUU",
-      "quantity": -273.0,
-      "avg_price": 5.298131868131867,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "quantity": -825.0,
+      "avg_price": 5.7239272727272725,
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
       "symbol": "VALE",
-      "quantity": -208.0,
-      "avg_price": 10.38,
-      "entry_ts": "2026-11-27T17:30:00+00:00"
+      "quantity": -380.0,
+      "avg_price": 10.35,
+      "entry_ts": "2026-11-30T21:00:00+00:00"
     },
     {
       "symbol": "VFC",
-      "quantity": -100.0,
-      "avg_price": 22.16,
-      "entry_ts": "2026-11-27T18:00:00+00:00"
+      "quantity": 38.0,
+      "avg_price": 20.88,
+      "entry_ts": "2026-11-30T21:00:00+00:00"
     },
     {
       "symbol": "VLTO",
-      "quantity": 32.0,
+      "quantity": 19.0,
       "avg_price": 118.07,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
       "symbol": "VRT",
-      "quantity": 2.0,
-      "avg_price": 177.24,
-      "entry_ts": "2026-11-27T17:30:00+00:00"
+      "quantity": -10.0,
+      "avg_price": 185.62,
+      "entry_ts": "2026-11-30T19:30:00+00:00"
     },
     {
-      "symbol": "VTR",
-      "quantity": 32.0,
-      "avg_price": 87.45,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "symbol": "VRTX",
+      "quantity": 1.0,
+      "avg_price": 522.11,
+      "entry_ts": "2026-11-30T17:30:00+00:00"
+    },
+    {
+      "symbol": "VZ",
+      "quantity": 39.0,
+      "avg_price": 46.58,
+      "entry_ts": "2026-11-30T16:00:00+00:00"
+    },
+    {
+      "symbol": "WDC",
+      "quantity": -8.0,
+      "avg_price": 319.065,
+      "entry_ts": "2026-11-30T16:00:00+00:00"
+    },
+    {
+      "symbol": "WEC",
+      "quantity": 20.0,
+      "avg_price": 117.69,
+      "entry_ts": "2026-11-30T20:00:00+00:00"
+    },
+    {
+      "symbol": "WELL",
+      "quantity": 8.0,
+      "avg_price": 249.49,
+      "entry_ts": "2026-11-30T20:00:00+00:00"
     },
     {
       "symbol": "WFRD",
-      "quantity": -25.0,
-      "avg_price": 81.43,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
-    },
-    {
-      "symbol": "WING",
-      "quantity": -15.0,
-      "avg_price": 157.54599999999996,
-      "entry_ts": "2026-11-27T16:30:00+00:00"
+      "quantity": -48.0,
+      "avg_price": 79.77,
+      "entry_ts": "2026-11-30T21:00:00+00:00"
     },
     {
       "symbol": "WM",
-      "quantity": 10.0,
-      "avg_price": 246.97,
-      "entry_ts": "2026-11-27T17:30:00+00:00"
+      "quantity": 8.0,
+      "avg_price": 243.72,
+      "entry_ts": "2026-11-30T16:00:00+00:00"
     },
     {
       "symbol": "WMT",
-      "quantity": 21.0,
+      "quantity": 16.0,
       "avg_price": 131.76,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
       "symbol": "WOLF",
-      "quantity": 27.0,
-      "avg_price": 17.98,
-      "entry_ts": "2026-11-27T15:30:00+00:00"
-    },
-    {
-      "symbol": "WPM",
-      "quantity": -16.0,
-      "avg_price": 119.82,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
+      "quantity": -70.0,
+      "avg_price": 19.18,
+      "entry_ts": "2026-11-30T19:30:00+00:00"
     },
     {
       "symbol": "WRB",
       "quantity": 27.0,
       "avg_price": 79.15,
-      "entry_ts": "2026-11-27T17:00:00+00:00"
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
-      "symbol": "WST",
-      "quantity": 5.0,
-      "avg_price": 368.0,
-      "entry_ts": "2026-11-27T16:30:00+00:00"
-    },
-    {
-      "symbol": "XEL",
-      "quantity": 37.0,
-      "avg_price": 81.1,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
-    },
-    {
-      "symbol": "XYL",
-      "quantity": 22.0,
-      "avg_price": 96.23863636363636,
-      "entry_ts": "2026-11-27T15:30:00+00:00"
+      "symbol": "WULF",
+      "quantity": -258.0,
+      "avg_price": 11.689844961240308,
+      "entry_ts": "2026-11-30T16:00:00+00:00"
     },
     {
       "symbol": "YUM",
       "quantity": 12.0,
       "avg_price": 166.27,
-      "entry_ts": "2026-11-27T16:00:00+00:00"
+      "entry_ts": "2026-10-29T15:00:00+00:00"
     },
     {
-      "symbol": "ZM",
-      "quantity": -26.0,
-      "avg_price": 88.64,
-      "entry_ts": "2026-10-28T18:00:00+00:00"
-    },
-    {
-      "symbol": "ZS",
-      "quantity": -5.0,
-      "avg_price": 236.68,
-      "entry_ts": "2026-11-27T17:00:00+00:00"
+      "symbol": "ZBH",
+      "quantity": 12.0,
+      "avg_price": 109.67,
+      "entry_ts": "2026-11-30T19:00:00+00:00"
     }
   ],
   "realized_pnl": 0.0,
-  "cumulative_friction": 121.40079769190633,
-  "cumulative_fees": 12.365562527999995,
-  "cumulative_borrow": 22.38491524305555,
-  "n_fills": 41622,
+  "cumulative_friction": 175.99252222023165,
+  "cumulative_fees": 18.323478372,
+  "cumulative_borrow": 22.837032942708326,
+  "n_fills": 42224,
   "benchmark_units": {},
   "version": 2,
   "simulated_capital": true,
-  "updated_utc": "2026-11-27T21:46:04+00:00"
+  "updated_utc": "2026-12-01T03:24:12+00:00"
 }
